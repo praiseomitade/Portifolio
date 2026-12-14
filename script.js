@@ -5,7 +5,7 @@ const url = input => { const value = String(input ?? '').trim(); if (!value) ret
 const tags = list => (list || []).map(t => `<span class="tag">${esc(t)}</span>`).join('');
 function heading(data) { return `<span class="eyebrow">${esc(data.eyebrow)}</span><h2>${esc(data.title)}</h2>${data.intro ? `<p>${esc(data.intro)}</p>` : ''}`; }
 function render(d) {
-  document.title = `${d.site.name} | Data Analytics & Business Intelligence`;
+  document.title = `${d.site.name} | Data Analytics & Automation`;
   el('site-nav').innerHTML = (d.navigation || []).map(n => `<a href="#${esc(n.id)}">${esc(n.label)}</a>`).join('');
   const h = d.hero;
   const resume = url(d.contact?.resume);
@@ -17,29 +17,77 @@ function render(d) {
   el('expertise-cards').innerHTML = (d.expertise.cards || []).map(c => `<article class="card"><div class="card-icon" aria-hidden="true">${esc(c.icon)}</div><h3>${esc(c.title)}</h3><p>${esc(c.description)}</p><div class="tags">${tags(c.tags)}</div></article>`).join('');
   el('tools-heading').innerHTML = heading(d.tools);
   
-const toolIcons = {
-  'microsoft excel': ['excel.png', 'EX'],
-  'mysql': ['MySQL.png', 'SQL'],
-  'sql / mysql': ['MySQL.png', 'SQL'],
-  'power bi': ['Microsoft Power BI.png', 'BI'],
-  'tableau': ['tableau.png', 'TB'],
-  'ibm spss': ['IBM.png', 'SP']
-};
-
-  el('tool-cloud').innerHTML = (d.tools.items || []).map(tool => {
-    const name = String(tool).trim();
-    const icon = toolIcons[name.toLowerCase()];
-    const visual = icon
-      ? `<img src="assets/icons/${icon[0]}" alt="" loading="lazy" />`
-      : `<span class="tool-fallback" aria-hidden="true">${esc(name.slice(0,2).toUpperCase())}</span>`;
-    return `<div class="tool-card"><div class="tool-icon" aria-hidden="true">${visual}</div><span class="tool-name">${esc(name)}</span></div>`;
+  // Local brand assets, including Simple Icons v14 (CC0).
+  const icons = {
+    'Microsoft Excel':'excel.png', 'Power BI':'Microsoft Power BI.png',
+    Tableau:'tableau.png', 'IBM SPSS':'IBM.png', MySQL:'MySQL.png',
+    Python:'python.svg', pandas:'pandas.svg', SQLite:'sqlite.svg',
+    'Google Sheets':'googlesheets.svg', 'Google Apps Script':'googleappsscript.svg'
+  };
+  function mark(name) {
+    const file = Object.hasOwn(icons, name) ? icons[name] : '';
+    const symbols = {'Beautiful Soup':'BS', Requests:'↗', 'CSV & JSON':'{}', 'Power Query':'PQ'};
+    return file ? `<img class="mark" alt="" src="assets/icons/${file}">` :
+      `<b class="mark" aria-hidden="true">${esc(symbols[name] || name.slice(0,2))}</b>`;
+  }
+  const groups = Object.entries(d.tools.groups || {});
+  const tools = d.tools.items || [];
+  const extras = tools.filter(name => !groups.some(([,g]) => Object.hasOwn(g,name)));
+  if (extras.length) groups.push(['Other tools', Object.fromEntries(extras.map(t=>[t,'']))]);
+  el('tool-cloud').innerHTML = groups.map(([title, entries]) => {
+    const rows = Object.entries(entries).filter(([name]) => tools.includes(name));
+    return rows.length ? `<article class="skill-group"><h3>${esc(title)}</h3>
+      ${rows.map(([name,note])=>`<div class="skill-row">${mark(name)}<div><strong>${esc(name)}</strong><small>${esc(note)}</small></div></div>`).join('')}</article>` : '';
   }).join('');
+
   if (d.services) {
     el('services-heading').innerHTML = heading(d.services);
-    el('services-grid').innerHTML = (d.services.items || []).map(item => `<article class="service-card"><div class="service-icon" aria-hidden="true">${esc(item.icon)}</div><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="tags">${tags(item.tags)}</div></article>`).join('');
+    el('services-grid').innerHTML = d.services.items.map(item => {
+      const project = d.projects.items.find(p=>p.link && p.link===item.link);
+      return `<article class="service-card"><div class="service-icon" aria-hidden="true">${esc(item.icon)}</div>
+        <h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
+        <div class="tags">${tags(item.tags)}</div>
+        <a href="${url(item.link)||'#contact'}" aria-label="${esc(project ? 'View ' + project.title : 'Discuss ' + item.title)}">${project?'View related project':'Discuss your research'} →</a></article>`;
+    }).join('');
   }
   el('projects-heading').innerHTML = heading(d.projects);
-  el('project-grid').innerHTML = (d.projects.items || []).length ? d.projects.items.map(p => `<article class="project"><div class="project-visual">${url(p.image) ? `<img src="${url(p.image)}" alt="${esc(p.title)} preview" />` : `<div class="dashboard-placeholder"><span class="placeholder-icon" aria-hidden="true">▥</span><span>Dashboard screenshot</span><small>Add a real project image in the content editor</small></div>`}</div><div class="project-body"><div class="project-category">${esc(p.category)}</div><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><div class="tags">${tags(p.tags)}</div>${url(p.link) ? `<a class="project-link project-button" href="${url(p.link)}" target="_blank" rel="noopener noreferrer">View Project <span aria-hidden="true">↗</span></a>` : `<span class="project-link project-button project-button-disabled" aria-disabled="true" title="Available after the project link is added">View Project <span aria-hidden="true">↗</span></span>`}</div></article>`).join('') : '<p class="empty-message">Project case studies will be added here.</p>';
+  const projects = d.projects.items || [];
+  const topics = [...new Set(projects.flatMap(p=>p.filters || []))].sort();
+  el('filters').innerHTML = ['All projects', ...topics].map((topic,i)=>
+    `<button type="button" aria-controls="project-grid" aria-pressed="${!i}">${esc(topic)}</button>`).join('');
+  el('project-grid').innerHTML = projects.map(p => {
+    const labels = (p.tags || []).map(t=>{
+      const key = ({Excel:'Microsoft Excel','Apps Script':'Google Apps Script',Pandas:'pandas'})[t] || t;
+      return `<span class="tag">${Object.hasOwn(icons,key)?mark(key):''}${esc(t)}</span>`;
+    }).join('');
+    return `<article class="project">
+      <div class="project-visual">${url(p.image)?`<img loading="lazy" src="${url(p.image)}" alt="${esc(p.title)} preview">`:''}</div>
+      <div class="project-body"><div class="project-category">${esc(p.category)}</div>
+        <h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><div class="tags">${labels}</div>
+        <div class="project-actions">
+          ${url(p.link)?`<a class="project-button" href="${url(p.link)}">View case study ↗</a>`:''}
+          ${url(p.download)?`<a href="${url(p.download)}" download aria-label="Download ${esc(p.title)} ZIP">Download ZIP ↓</a>`:''}
+        </div>
+      </div></article>`;
+  }).join('');
+  const buttons = [...el('filters').children];
+  function filterProjects(index) {
+    buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+    let count=0;
+    projects.forEach((p,i)=>{
+      const visible = !index || p.filters?.includes(topics[index-1]);
+      el('project-grid').children[i].hidden = !visible;
+      if(visible) count++;
+    });
+    el('result-count').textContent = count + (count===1?' project':' projects');
+  }
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>filterProjects(i)));
+  filterProjects(0);
+  if (d.workflow) {
+    el('workflow-heading').innerHTML = heading(d.workflow);
+    el('steps').innerHTML = d.workflow.steps.map(s=>`<li><h3>${esc(s.title)}</h3><p>${esc(s.description)}</p></li>`).join('');
+  } else el('workflow').hidden = true;
+
   const a = d.about;
   el('about-content').innerHTML = `<span class="eyebrow">${esc(a.eyebrow)}</span><h2>${esc(a.title)}</h2>${(a.paragraphs || []).map(p => `<p>${esc(p)}</p>`).join('')}<div class="check-grid">${(a.highlights || []).map(t => `<div class="check">${esc(t)}</div>`).join('')}</div>`;
   el('cert-heading').innerHTML = heading(d.certifications);

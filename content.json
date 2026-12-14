@@ -11,24 +11,24 @@
       "id": "home"
     },
     {
-      "label": "About",
-      "id": "about"
-    },
-    {
       "label": "Expertise",
       "id": "expertise"
-    },
-    {
-      "label": "Skills",
-      "id": "tools"
     },
     {
       "label": "Services",
       "id": "services"
     },
     {
+      "label": "Skills",
+      "id": "tools"
+    },
+    {
       "label": "Projects",
       "id": "projects"
+    },
+    {
+      "label": "About",
+      "id": "about"
     },
     {
       "label": "Certifications",
@@ -40,28 +40,33 @@
     }
   ],
   "hero": {
-    "eyebrow": "DATA ANALYTICS · BUSINESS INTELLIGENCE · REPORTING",
+    "eyebrow": "ANALYTICS · BUSINESS INTELLIGENCE · AUTOMATION",
     "name": "Praise Omitade",
-    "title": "Data Analyst | I Help Businesses & Organizations Stop Guessing with Clear Dashboards, Reports & Data Insights | Excel, MySQL & Power BI",
+    "title": "Data Analyst | Business Intelligence & Data Automation Specialist",
     "primaryButton": "View My Projects",
-    "secondaryButton": "Download Resume",
+    "secondaryButton": "Download Résumé",
     "image": "assets/headshot-linkedin.jpg",
     "imageAlt": "Portrait of Praise Omitade",
     "tagline": "Making data make sense.",
-    "tertiaryButton": "Let's Connect"
+    "tertiaryButton": "Hire Me",
+    "description": "I help teams collect and clean data, automate recurring reports and track business performance. I work with Excel, Power BI, SQL, Python and Google Sheets."
   },
   "metrics": [
     {
-      "value": "Excel + MySQL + Power BI",
-      "label": "Data Analytics workflows"
+      "value": "97,029",
+      "label": "Synthetic records in the Crestline model"
     },
     {
-      "value": "5+",
-      "label": "Analytical tools"
+      "value": "52,450",
+      "label": "Simulated retail records assessed"
     },
     {
-      "value": "2023",
-      "label": "Data Analytics since"
+      "value": "1,000",
+      "label": "Books extracted from a demo catalog"
+    },
+    {
+      "value": "16",
+      "label": "Table relationships mapped at Crestline"
     }
   ],
   "expertise": {
@@ -90,37 +95,72 @@
         ]
       },
       {
-        "icon": "⌁",
-        "title": "Research & Insights",
-        "description": "Support research workflows, statistical analysis, and evidence-based reporting.",
+        "icon": "↻",
+        "title": "Data Automation",
+        "description": "Collect public web data with Python and automate spreadsheet checks with Google Apps Script.",
         "tags": [
-          "SPSS",
-          "Research",
-          "Data Quality"
+          "Python",
+          "Google Sheets",
+          "Apps Script"
         ]
       }
     ]
   },
   "tools": {
     "eyebrow": "MY TOOLKIT",
-    "title": "Technical Skills",
+    "title": "Technical skills",
     "items": [
       "Microsoft Excel",
       "Power BI",
       "Tableau",
+      "IBM SPSS",
+      "Python",
       "MySQL",
-      "IBM SPSS"
-    ]
+      "pandas",
+      "SQLite",
+      "Beautiful Soup",
+      "Requests",
+      "CSV & JSON",
+      "Google Sheets",
+      "Google Apps Script",
+      "Power Query"
+    ],
+    "groups": {
+      "Analysis & visualization": {
+        "Microsoft Excel": "PivotTables, formulas and dashboards",
+        "Power BI": "Report design and DAX planning",
+        "Tableau": "Interactive charts and visual analysis",
+        "IBM SPSS": "Statistical analysis for research"
+      },
+      "Programming & databases": {
+        "Python": "Reusable scripts and data processing",
+        "MySQL": "SQL queries and table joins",
+        "pandas": "Data cleaning and transformation",
+        "SQLite": "Aggregation and reconciliation"
+      },
+      "Web scraping & extraction": {
+        "Beautiful Soup": "HTML parsing and product extraction",
+        "Requests": "Fetching public catalog pages",
+        "Python": "Pagination and duplicate checks",
+        "CSV & JSON": "Structured data exports"
+      },
+      "Automation & data engineering": {
+        "Google Sheets": "Searchable tables and dynamic reports",
+        "Google Apps Script": "Custom menus and audit logs",
+        "Power Query": "Data preparation and ETL",
+        "Microsoft Excel": "Automated calculations and checks"
+      }
+    }
   },
   "projects": {
     "eyebrow": "SELECTED WORK",
     "title": "Featured Projects",
-    "intro": "Explore the data, methods and decisions behind six analytics projects. Each case study includes its source materials or report.",
+    "intro": "Browse by skill, read the case studies or download a project with its supporting files.",
     "items": [
       {
         "category": "SALES ANALYTICS · PORTFOLIO CASE STUDY",
         "title": "E-Commerce Sales Performance Analysis",
-        "description": "Analyzed 600 e-commerce transactions to evaluate revenue, profitability, customer orders, and regional performance. Developed an Excel executive dashboard and documented key findings.",
+        "description": "Which products and regions drove profit? An Excel dashboard tracks 600 simulated transactions, including 538 completed orders.",
         "tags": [
           "Excel",
           "Data Cleaning",
@@ -129,12 +169,16 @@
         ],
         "image": "projects/ecommerce/Ecommerce-Executive-Dashboard.png",
         "link": "projects/ecommerce/",
-        "linkLabel": "View Project"
+        "linkLabel": "View Project",
+        "filters": [
+          "Business Intelligence"
+        ],
+        "download": "projects/ecommerce/ecommerce.zip"
       },
       {
         "title": "Sales and Operations Dashboard",
         "category": "SIMULATED RETAIL DATA · EXCEL",
-        "description": "In a fictional eight-branch retail business, sales rose while operating profit fell. What absorbed the extra revenue?",
+        "description": "Why did profit fall as sales grew? Across eight simulated branches, sales rose 20.9% while operating profit fell 49.5%.",
         "tags": [
           "Excel",
           "Profitability",
@@ -142,12 +186,16 @@
         ],
         "image": "projects/sales/view-1.png",
         "link": "projects/sales/",
-        "linkLabel": "View Project"
+        "linkLabel": "View Project",
+        "filters": [
+          "Business Intelligence"
+        ],
+        "download": "projects/sales/sales.zip"
       },
       {
         "title": "Enterprise ETL and Data Quality Management",
         "category": "NORTHBRIDGE · SYNTHETIC RETAIL DATA",
-        "description": "Of 52,450 retail records from 60 files, 50,000 passed validation. The workbook accounts for every remaining record.",
+        "description": "How much data was usable? Of 52,450 synthetic records, 50,000 passed validation, 1,200 were duplicates and 1,250 were rejected.",
         "tags": [
           "Excel",
           "Data quality",
@@ -155,12 +203,16 @@
         ],
         "image": "projects/quality/cover.png",
         "link": "projects/quality/",
-        "linkLabel": "View Project"
+        "linkLabel": "View Project",
+        "filters": [
+          "Data Engineering"
+        ],
+        "download": "projects/quality/quality.zip"
       },
       {
         "title": "Enterprise Data Modeling",
         "category": "CRESTLINE · SIMULATED DISTRIBUTION DATA",
-        "description": "How can sales, returns and inventory share dimensions without double counting? The Crestline design maps 16 relationships across nine tables.",
+        "description": "How can sales, returns and inventory share dimensions? The proposed nine-table model maps 16 relationships and documents 27 validation checks.",
         "tags": [
           "Data modeling",
           "Relationships",
@@ -168,12 +220,17 @@
         ],
         "image": "projects/model/cover.png",
         "link": "projects/model/",
-        "linkLabel": "View Project"
+        "linkLabel": "View Project",
+        "filters": [
+          "Data Engineering",
+          "Business Intelligence"
+        ],
+        "download": "projects/model/model.zip"
       },
       {
         "title": "Web Scraping and Data Extraction",
         "category": "BOOKS TO SCRAPE · CATALOG ANALYSIS",
-        "description": "A Python scraper collected a 1,000-book catalog. The export contains 1,000 distinct product URLs, with an average price of £35.07 and a mean rating of 2.92 out of five.",
+        "description": "Can a script collect a complete catalog? The Python export contains 1,000 distinct book URLs with an average price of £35.07.",
         "tags": [
           "Python",
           "BeautifulSoup",
@@ -182,12 +239,18 @@
         ],
         "image": "projects/scraping/view-2.png",
         "link": "projects/scraping/",
-        "linkLabel": "View Project"
+        "linkLabel": "View Project",
+        "filters": [
+          "Web Scraping",
+          "Python",
+          "Automation"
+        ],
+        "download": "projects/scraping/scraping.zip"
       },
       {
         "title": "B2B Data Mining and Google Sheets Automation",
         "category": "COMPANY RESEARCH · INDEPENDENT PILOT",
-        "description": "Consolidating 40 public listings by SEC identifier produced 39 companies across eight sectors. A Google Sheets audit flags gaps in the research.",
+        "description": "How can a team spot duplicate companies? Grouping 40 public listings by SEC identifier produced 39 companies across eight sectors.",
         "tags": [
           "Excel",
           "Google Sheets",
@@ -195,7 +258,11 @@
         ],
         "image": "projects/b2b/view-1.png",
         "link": "projects/b2b/",
-        "linkLabel": "View Project"
+        "linkLabel": "View Project",
+        "filters": [
+          "Automation"
+        ],
+        "download": "projects/b2b/b2b.zip"
       }
     ]
   },
@@ -246,62 +313,126 @@
   "services": {
     "eyebrow": "HOW I CAN HELP",
     "title": "Services",
-    "intro": "Practical data support for businesses, organizations, and research projects.",
+    "intro": "Choose a service to see how I approach similar work in my portfolio.",
     "items": [
       {
-        "icon": "▦",
-        "title": "Data Cleaning & Preparation",
-        "description": "Organize, validate, and prepare datasets for reliable analysis and reporting.",
+        "icon": "01",
+        "title": "Google Sheets & workflow automation",
+        "description": "Replace repetitive spreadsheet checks with custom menus, searchable tables and an audit log.",
+        "tags": [
+          "Google Sheets",
+          "Google Apps Script"
+        ],
+        "link": "projects/b2b/"
+      },
+      {
+        "icon": "02",
+        "title": "Web scraping & data extraction",
+        "description": "Collect product names, prices and availability from permitted public sources into a structured file.",
+        "tags": [
+          "Python",
+          "Beautiful Soup",
+          "Requests"
+        ],
+        "link": "projects/scraping/"
+      },
+      {
+        "icon": "03",
+        "title": "B2B data mining & research",
+        "description": "Build a searchable company directory, merge duplicates and flag missing information for review.",
+        "tags": [
+          "Excel",
+          "Google Sheets"
+        ],
+        "link": "projects/b2b/"
+      },
+      {
+        "icon": "04",
+        "title": "Python data processing",
+        "description": "Turn recurring data preparation into a reusable script that checks records and exports Excel or CSV files.",
+        "tags": [
+          "Python",
+          "pandas"
+        ],
+        "link": "projects/scraping/"
+      },
+      {
+        "icon": "05",
+        "title": "Data cleaning & ETL",
+        "description": "Combine files, trace errors to their source and reconcile accepted, rejected and duplicate records.",
         "tags": [
           "Excel",
           "Power Query"
-        ]
+        ],
+        "link": "projects/quality/"
       },
       {
-        "icon": "▥",
-        "title": "Dashboards & Reporting",
-        "description": "Build clear dashboards and reports to help teams monitor results and performance.",
+        "icon": "06",
+        "title": "SQL & relational data modeling",
+        "description": "Define table relationships, write reporting queries and check that totals remain consistent across joins.",
         "tags": [
-          "Power BI",
-          "Excel",
-          "Tableau"
-        ]
-      },
-      {
-        "icon": "⌘",
-        "title": "SQL & Database Analysis",
-        "description": "Work with databases, write SQL queries, and retrieve data for reporting and analysis.",
-        "tags": [
+          "SQL",
           "MySQL",
-          "SQL"
-        ]
+          "Data modeling"
+        ],
+        "link": "projects/model/"
       },
       {
-        "icon": "◫",
-        "title": "Research & Statistical Analysis",
-        "description": "Support research data analysis, interpretation, and structured reporting.",
+        "icon": "07",
+        "title": "Data analysis & business intelligence",
+        "description": "Compare sales, margins and order patterns to identify where performance differs by region or product.",
+        "tags": [
+          "Excel",
+          "SQL"
+        ],
+        "link": "projects/ecommerce/"
+      },
+      {
+        "icon": "08",
+        "title": "Dashboard development",
+        "description": "Track revenue, costs and operating profit side by side with dashboards built around your targets.",
+        "tags": [
+          "Excel",
+          "Power BI",
+          "Tableau"
+        ],
+        "link": "projects/sales/"
+      },
+      {
+        "icon": "09",
+        "title": "Statistical & research analysis",
+        "description": "Organize survey data, summarize findings and explain statistical results in a report for your audience.",
         "tags": [
           "IBM SPSS",
           "Excel"
-        ]
+        ],
+        "link": "#contact"
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "MY PROCESS",
+    "title": "How I work",
+    "steps": [
+      {
+        "title": "Understand",
+        "description": "Define the question, audience and deliverables."
       },
       {
-        "icon": "↗",
-        "title": "Performance & Trend Analysis",
-        "description": "Examine trends and key indicators to identify changes and areas that need attention.",
-        "tags": [
-          "Power BI",
-          "Excel"
-        ]
+        "title": "Collect",
+        "description": "Gather files and confirm access to approved sources."
       },
       {
-        "icon": "≡",
-        "title": "Data Entry & Quality Checks",
-        "description": "Enter, review, and check datasets for completeness, consistency, and accuracy.",
-        "tags": [
-          "Excel",
-          "Data Quality"
-        ]
+        "title": "Prepare",
+        "description": "Standardize fields, remove duplicates and check totals."
+      },
+      {
+        "title": "Analyze & automate",
+        "description": "Build reports and automate repeatable tasks."
+      },
+      {
+        "title": "Deliver",
+        "description": "Share the results, working files and instructions for reuse."
       }
     ]
   }
