@@ -16,7 +16,9 @@ Higher discounts and product costs together exceeded the gain in gross sales. Re
 
 A 3% reduction in cost of goods sold produced a larger modeled gain than a 10% cut in discounts. These scenarios hold other inputs constant. They estimate potential changes in profit for a fictional business.
 
-## Files
 
-- [Case study](index.html)
-- [Case study · PDF](case-study.pdf)
+## Downloads
+
+- [Case study](case-study.pdf)
+- [Indexed analysis](sales.xlsx) — new Excel edition based on project evidence.
+- Project images are included as PNG files.

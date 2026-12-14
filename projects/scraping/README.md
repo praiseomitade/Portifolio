@@ -1,25 +1,23 @@
 # Web Scraping and Data Extraction
 
-A 40-listing sample and three offline tests show how to check a book catalog extraction workflow before scaling it.
+A Python scraper collected a 1,000-book catalog. The export contains 1,000 distinct product URLs, with an average price of £35.07 and a mean rating of 2.92 out of five.
 
-**Methods** · Python · BeautifulSoup · Requests · Offline testing
+## Collect the catalog
 
-## Establishing a baseline
+The bulk script follows the next-page link and reads product cards for titles, prices, ratings, availability and URLs. It writes a CSV and an Excel file. The supplied CSV is the source for the downloadable workbook.
 
-The pilot recorded prices and availability by hand from the first two catalog pages. All 40 books were in stock. Prices ranged from £12.84 to £57.25 and averaged £34.96. These are demonstration prices.
+## Check the results
 
-## Testing the parser
+All 1,000 URLs are unique and all nine fields are populated in every row. The demo prices range from £10.00 to £59.99. These figures describe the sandbox catalog only.
 
-The test log records three passing checks using offline HTML fixtures for a catalog, an empty catalog and a product. The pilot report describes pagination, product identifiers and CSV and JSON exports.
+## Separate the pilot
 
-## What the evidence supports
+The earlier 40-item sample was recorded manually. Its three offline tests exercise a separate parser. The full-catalog figures come from the supplied export, not from those tests.
 
-The pilot documents a DNS failure. A separate report describes a full run across 50 pages, but the raw export, script and validation log are unavailable. The figures here use the pilot only.
+The scripts folder contains bulk_scraper.py and a separate scraper.py pilot with test_scraper.py. Dependencies include requests, beautifulsoup4, pandas, urllib3 and openpyxl. Run the bulk script in a fresh directory to avoid replacing prior exports.
 
-## Files
+## Downloads
 
-- [Case study](index.html)
-- [Pilot report · PDF](case-study.pdf)
-- [Offline test log · TXT](offline-tests.txt)
-
-Source — https://books.toscrape.com/
+- [Case study](case-study.pdf)
+- [Book catalog](scraping.xlsx) — new Excel edition based on project evidence.
+- Project images are included as PNG files.

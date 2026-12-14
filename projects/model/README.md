@@ -1,22 +1,22 @@
 # Enterprise Data Modeling
 
-A proposed finance model connects budgets and actuals across four departments. The example uses synthetic data to show why higher revenue can still leave operating profit below budget.
+How can sales, returns and inventory share dimensions without double counting? The Crestline design maps 16 relationships across nine tables.
 
-**Methods** · Dimensional modeling · SQLite · Python · DAX design
+## Start with the grain
 
-## Defining one row
+A sales line, a return and an inventory snapshot describe different events. Keeping them in separate fact tables prevents a join from multiplying sales or adding inventory balances across dates.
 
-Each of the 96 synthetic records represents one department in one month. The proposed FactFinance table links to DimDate and DimDepartment through two one-to-many relationships.
+## Check the relationships
 
-## Checking the result
+The supplied validation report records 27 passing checks across 97,029 synthetic rows. It checks dimension keys, fact references, links between returns and sales, and the uniqueness of inventory snapshots.
 
-The study reports Python aggregation and an independent SQLite check. Subtracting cost of goods sold and operating expenses from revenue explains how costs can outweigh a favorable revenue variance.
+## Know the limits
 
-## Implementation scope
+The dashboard is a mockup. Expected measure values were calculated separately. The DAX expressions were not run in Power BI. The Excel reference lists table sizes and reported validation counts.
 
-The report proposes DAX measures and a star schema. The diagram illustrates that proposal. No native Power BI model or executed DAX results are included.
 
-## Files
+## Downloads
 
-- [Case study](index.html)
-- [Finance case study · PDF](case-study.pdf)
+- [Case study](case-study.pdf)
+- [Model reference](model.xlsx) — new Excel edition based on project evidence.
+- Project images are included as PNG files.

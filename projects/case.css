@@ -15,3 +15,9 @@
 .study footer{padding:32px 0;color:#1556bb}
 .study a:hover{text-decoration:underline}
 @media print{.study nav,.study aside,.study footer{display:none}.study header{padding:20px}.study figure{width:70%;margin:auto}.study article{font-size:14px;margin:15px auto}.study section{margin-bottom:12px}}
+
+.quick{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.quick a{padding:12px 16px;border:1px solid #1556bb;color:#1556bb;border-radius:9px;font-weight:bold}
+.quick a:first-child{color:white;background:#1556bb}
+.study figure img{max-height:75vh;object-fit:contain;background:#f6f8fb}
+@media print{.quick{display:none}}

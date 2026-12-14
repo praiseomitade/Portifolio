@@ -114,3 +114,4 @@
 .service-card .tags{display:flex;gap:7px;flex-wrap:wrap}
 @media(max-width:900px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.services-grid{grid-template-columns:1fr}.service-card p{min-height:0}.section-services{padding:72px 0}}
+.project-visual img[src="projects/model/cover.png"]{object-fit:contain;background:#062537}

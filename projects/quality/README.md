@@ -14,9 +14,11 @@ The report separates 1,200 duplicates from 1,250 rejected rows. The remaining 50
 
 ## Where validation failed
 
-Invalid quantities accounted for 350 rejections. Invalid dates, unknown branches and unknown products each accounted for 300. The workbook includes all 2,450 exceptions and samples of 1,000 rows each for raw, clean and audit data. The full pipeline code is unavailable.
+Invalid quantities accounted for 350 rejections. Invalid dates, unknown branches and unknown products each accounted for 300. The original workbook includes all 2,450 exceptions and samples of 1,000 rows each for raw, clean and audit data. The full pipeline code is unavailable.
 
-## Files
 
-- [Case study](index.html)
-- [Case study · PDF](case-study.pdf)
+## Downloads
+
+- [Case study](case-study.pdf)
+- [Reconciliation summary](quality.xlsx) — new Excel edition based on project evidence.
+- Project images are included as PNG files.

@@ -140,7 +140,7 @@
           "Profitability",
           "Scenario analysis"
         ],
-        "image": "projects/sales/cover.png",
+        "image": "projects/sales/view-1.png",
         "link": "projects/sales/",
         "linkLabel": "View Project"
       },
@@ -159,12 +159,11 @@
       },
       {
         "title": "Enterprise Data Modeling",
-        "category": "SYNTHETIC FINANCE DATA · PROPOSED MODEL",
-        "description": "A proposed finance model connects budgets and actuals across four departments. The example uses synthetic data to show why higher revenue can still leave operating profit below budget.",
+        "category": "CRESTLINE · SIMULATED DISTRIBUTION DATA",
+        "description": "How can sales, returns and inventory share dimensions without double counting? The Crestline design maps 16 relationships across nine tables.",
         "tags": [
-          "Dimensional modeling",
-          "SQLite",
-          "Python",
+          "Data modeling",
+          "Relationships",
           "DAX design"
         ],
         "image": "projects/model/cover.png",
@@ -173,15 +172,15 @@
       },
       {
         "title": "Web Scraping and Data Extraction",
-        "category": "BOOKS TO SCRAPE · TECHNICAL PILOT",
-        "description": "A 40-listing sample and three offline tests show how to check a book catalog extraction workflow before scaling it.",
+        "category": "BOOKS TO SCRAPE · CATALOG ANALYSIS",
+        "description": "A Python scraper collected a 1,000-book catalog. The export contains 1,000 distinct product URLs, with an average price of £35.07 and a mean rating of 2.92 out of five.",
         "tags": [
           "Python",
           "BeautifulSoup",
-          "Requests",
-          "Offline testing"
+          "Pandas",
+          "Excel"
         ],
-        "image": "projects/scraping/cover.png",
+        "image": "projects/scraping/view-2.png",
         "link": "projects/scraping/",
         "linkLabel": "View Project"
       },
@@ -194,7 +193,7 @@
           "Google Sheets",
           "Apps Script"
         ],
-        "image": "projects/b2b/cover.png",
+        "image": "projects/b2b/view-1.png",
         "link": "projects/b2b/",
         "linkLabel": "View Project"
       }

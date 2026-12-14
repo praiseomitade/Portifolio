@@ -16,9 +16,9 @@ The Google Sheets version adds a company search, quality monitor and an Apps Scr
 
 The Excel workbook covers the underlying research and validation. The PDF documents the additional automation in Google Sheets. Contact enrichment is partial and a syntax check cannot establish deliverability.
 
-## Files
 
-- [Case study](index.html)
-- [Case study · PDF](case-study.pdf)
+## Downloads
 
-Source — https://github.com/datasets/s-and-p-500-companies
+- [Case study](case-study.pdf)
+- [Sector summary](b2b.xlsx) — new Excel edition based on project evidence.
+- Project images are included as PNG files.

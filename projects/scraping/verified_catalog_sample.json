@@ -1,0 +1,322 @@
+[
+  {
+    "catalog_position": 1,
+    "catalog_page": 1,
+    "price_gbp": 51.77,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 2,
+    "catalog_page": 1,
+    "price_gbp": 53.74,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 3,
+    "catalog_page": 1,
+    "price_gbp": 50.1,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 4,
+    "catalog_page": 1,
+    "price_gbp": 47.82,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 5,
+    "catalog_page": 1,
+    "price_gbp": 54.23,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 6,
+    "catalog_page": 1,
+    "price_gbp": 22.65,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 7,
+    "catalog_page": 1,
+    "price_gbp": 33.34,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 8,
+    "catalog_page": 1,
+    "price_gbp": 17.93,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 9,
+    "catalog_page": 1,
+    "price_gbp": 22.6,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 10,
+    "catalog_page": 1,
+    "price_gbp": 52.15,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 11,
+    "catalog_page": 1,
+    "price_gbp": 13.99,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 12,
+    "catalog_page": 1,
+    "price_gbp": 20.66,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 13,
+    "catalog_page": 1,
+    "price_gbp": 17.46,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 14,
+    "catalog_page": 1,
+    "price_gbp": 52.29,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 15,
+    "catalog_page": 1,
+    "price_gbp": 35.02,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 16,
+    "catalog_page": 1,
+    "price_gbp": 57.25,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 17,
+    "catalog_page": 1,
+    "price_gbp": 23.88,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 18,
+    "catalog_page": 1,
+    "price_gbp": 37.59,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 19,
+    "catalog_page": 1,
+    "price_gbp": 51.33,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 20,
+    "catalog_page": 1,
+    "price_gbp": 45.17,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 21,
+    "catalog_page": 2,
+    "price_gbp": 12.84,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 22,
+    "catalog_page": 2,
+    "price_gbp": 37.32,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 23,
+    "catalog_page": 2,
+    "price_gbp": 30.52,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 24,
+    "catalog_page": 2,
+    "price_gbp": 25.27,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 25,
+    "catalog_page": 2,
+    "price_gbp": 34.53,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 26,
+    "catalog_page": 2,
+    "price_gbp": 54.64,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 27,
+    "catalog_page": 2,
+    "price_gbp": 22.5,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 28,
+    "catalog_page": 2,
+    "price_gbp": 53.13,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 29,
+    "catalog_page": 2,
+    "price_gbp": 40.3,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 30,
+    "catalog_page": 2,
+    "price_gbp": 44.18,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 31,
+    "catalog_page": 2,
+    "price_gbp": 17.66,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 32,
+    "catalog_page": 2,
+    "price_gbp": 31.05,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 33,
+    "catalog_page": 2,
+    "price_gbp": 23.82,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 34,
+    "catalog_page": 2,
+    "price_gbp": 36.89,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 35,
+    "catalog_page": 2,
+    "price_gbp": 15.94,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 36,
+    "catalog_page": 2,
+    "price_gbp": 33.29,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 37,
+    "catalog_page": 2,
+    "price_gbp": 18.02,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 38,
+    "catalog_page": 2,
+    "price_gbp": 19.63,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 39,
+    "catalog_page": 2,
+    "price_gbp": 52.22,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  },
+  {
+    "catalog_position": 40,
+    "catalog_page": 2,
+    "price_gbp": 33.63,
+    "availability": "In stock",
+    "source_url": "https://books.toscrape.com/catalogue/page-2.html",
+    "observed_date": "2026-12-14"
+  }
+]
