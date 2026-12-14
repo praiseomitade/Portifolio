@@ -115,22 +115,89 @@
   "projects": {
     "eyebrow": "SELECTED WORK",
     "title": "Featured Projects",
-    "intro": "Explore examples of my analysis, reporting, and dashboard work. Each project will include its tools, a brief summary, and a link to the full case study.",
+    "intro": "Explore the data, methods and decisions behind six analytics projects. Each case study includes its source materials or report.",
     "items": [
       {
-  "category": "SALES ANALYTICS · PORTFOLIO CASE STUDY",
-  "title": "E-Commerce Sales Performance Analysis",
-  "description": "Analyzed 600 e-commerce transactions to evaluate revenue, profitability, customer orders, and regional performance. Developed an Excel executive dashboard and documented key findings.",
-  "tags": [
-    "Excel",
-    "Data Cleaning",
-    "Sales Analytics",
-    "Reporting"
-  ],
-  "image": "projects/ecommerce/Ecommerce-Executive-Dashboard.png",
-  "link": "projects/ecommerce/",
-  "linkLabel": "View Project"
-}
+        "category": "SALES ANALYTICS · PORTFOLIO CASE STUDY",
+        "title": "E-Commerce Sales Performance Analysis",
+        "description": "Analyzed 600 e-commerce transactions to evaluate revenue, profitability, customer orders, and regional performance. Developed an Excel executive dashboard and documented key findings.",
+        "tags": [
+          "Excel",
+          "Data Cleaning",
+          "Sales Analytics",
+          "Reporting"
+        ],
+        "image": "projects/ecommerce/Ecommerce-Executive-Dashboard.png",
+        "link": "projects/ecommerce/",
+        "linkLabel": "View Project"
+      },
+      {
+        "title": "Sales and Operations Dashboard",
+        "category": "SIMULATED RETAIL DATA · EXCEL",
+        "description": "In a fictional eight-branch retail business, sales rose while operating profit fell. What absorbed the extra revenue?",
+        "tags": [
+          "Excel",
+          "Profitability",
+          "Scenario analysis"
+        ],
+        "image": "projects/sales/cover.png",
+        "link": "projects/sales/",
+        "linkLabel": "View Project"
+      },
+      {
+        "title": "Enterprise ETL and Data Quality Management",
+        "category": "NORTHBRIDGE · SYNTHETIC RETAIL DATA",
+        "description": "Of 52,450 retail records from 60 files, 50,000 passed validation. The workbook accounts for every remaining record.",
+        "tags": [
+          "Excel",
+          "Data quality",
+          "Reconciliation"
+        ],
+        "image": "projects/quality/cover.png",
+        "link": "projects/quality/",
+        "linkLabel": "View Project"
+      },
+      {
+        "title": "Enterprise Data Modeling",
+        "category": "SYNTHETIC FINANCE DATA · PROPOSED MODEL",
+        "description": "A proposed finance model connects budgets and actuals across four departments. The example uses synthetic data to show why higher revenue can still leave operating profit below budget.",
+        "tags": [
+          "Dimensional modeling",
+          "SQLite",
+          "Python",
+          "DAX design"
+        ],
+        "image": "projects/model/cover.png",
+        "link": "projects/model/",
+        "linkLabel": "View Project"
+      },
+      {
+        "title": "Web Scraping and Data Extraction",
+        "category": "BOOKS TO SCRAPE · TECHNICAL PILOT",
+        "description": "A 40-listing sample and three offline tests show how to check a book catalog extraction workflow before scaling it.",
+        "tags": [
+          "Python",
+          "BeautifulSoup",
+          "Requests",
+          "Offline testing"
+        ],
+        "image": "projects/scraping/cover.png",
+        "link": "projects/scraping/",
+        "linkLabel": "View Project"
+      },
+      {
+        "title": "B2B Data Mining and Google Sheets Automation",
+        "category": "COMPANY RESEARCH · INDEPENDENT PILOT",
+        "description": "Consolidating 40 public listings by SEC identifier produced 39 companies across eight sectors. A Google Sheets audit flags gaps in the research.",
+        "tags": [
+          "Excel",
+          "Google Sheets",
+          "Apps Script"
+        ],
+        "image": "projects/b2b/cover.png",
+        "link": "projects/b2b/",
+        "linkLabel": "View Project"
+      }
     ]
   },
   "about": {

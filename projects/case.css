@@ -1,0 +1,17 @@
+.study header{background:var(--navy);color:white;padding-bottom:48px}
+.study :is(nav,header>div,main){width:min(90%,960px);margin:auto}
+.study nav{display:flex;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ffffff38;margin-bottom:45px;font-weight:700}
+.study strong,.study small{color:#86d6ff;letter-spacing:.05em}
+.study h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;letter-spacing:-.04em;margin:18px 0}
+.study header p{font-size:1.14rem;max-width:72ch;color:#e4efff}
+.study figure{margin:32px 0}
+.study figure img{display:block;width:100%;border:1px solid var(--line);border-radius:14px}
+.study figcaption{font-size:.9rem;color:#526581;margin-top:8px}
+.study article{max-width:72ch;margin:40px auto}
+.study h2{line-height:1.25;letter-spacing:-.02em;margin-bottom:8px}
+.study section{margin-bottom:28px}
+.study aside{background:var(--paper);padding:25px;border-radius:16px}
+.study aside a{display:inline-block;background:#1556bb;color:white;padding:12px 18px;border-radius:9px;margin:8px 10px 0 0;font-weight:bold}
+.study footer{padding:32px 0;color:#1556bb}
+.study a:hover{text-decoration:underline}
+@media print{.study nav,.study aside,.study footer{display:none}.study header{padding:20px}.study figure{width:70%;margin:auto}.study article{font-size:14px;margin:15px auto}.study section{margin-bottom:12px}}

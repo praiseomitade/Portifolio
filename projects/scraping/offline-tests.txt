@@ -1,0 +1,8 @@
+test_catalog (test_scraper.Tests.test_catalog) ... ok
+test_empty_catalog (test_scraper.Tests.test_empty_catalog) ... ok
+test_product (test_scraper.Tests.test_product) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
