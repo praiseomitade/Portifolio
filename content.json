@@ -167,7 +167,7 @@
           "Sales Analytics",
           "Reporting"
         ],
-        "image": "projects/ecommerce/Ecommerce-Executive-Dashboard.png",
+        "image": "projects/ecommerce/Ecommerce-Executive-Dashboard-preview.webp",
         "link": "projects/ecommerce/",
         "linkLabel": "View Project",
         "filters": [
@@ -184,7 +184,7 @@
           "Profitability",
           "Scenario analysis"
         ],
-        "image": "projects/sales/view-1.png",
+        "image": "projects/sales/view-1-preview.webp",
         "link": "projects/sales/",
         "linkLabel": "View Project",
         "filters": [
@@ -201,7 +201,7 @@
           "Data quality",
           "Reconciliation"
         ],
-        "image": "projects/quality/cover.png",
+        "image": "projects/quality/cover-preview.webp",
         "link": "projects/quality/",
         "linkLabel": "View Project",
         "filters": [
@@ -218,7 +218,7 @@
           "Relationships",
           "DAX design"
         ],
-        "image": "projects/model/cover.png",
+        "image": "projects/model/cover-preview.webp",
         "link": "projects/model/",
         "linkLabel": "View Project",
         "filters": [
@@ -256,7 +256,7 @@
           "Google Sheets",
           "Apps Script"
         ],
-        "image": "projects/b2b/view-1.png",
+        "image": "projects/b2b/view-1-preview.webp",
         "link": "projects/b2b/",
         "linkLabel": "View Project",
         "filters": [
@@ -282,19 +282,19 @@
       {
         "title": "Data Analytics & Visualization with Tableau and Power BI",
         "issuer": "AQskills",
-        "image": "assets/data-analytics-and-visualization-with-tableau-and-power-bi.png",
+        "image": "assets/data-analytics-and-visualization-with-tableau-and-power-bi-preview.webp",
         "link": " https://www.aqskill.org/verify/2651A288224"
       },
       {
         "title": "Database Management with MySQL",
         "issuer": "AQskills",
-        "image": "assets/database-management-for-my-sql-certificate.png",
+        "image": "assets/database-management-for-my-sql-certificate-preview.webp",
         "link": " https://www.aqskill.org/verify/2093A288224"
       },
       {
         "title": "Microsoft Excel",
         "issuer": "AQskills",
-        "image": "assets/data-analysis-excel-certification.png",
+        "image": "assets/data-analysis-excel-certification-preview.webp",
         "link": " https://www.aqskill.org/verify/850A288224"
       }
     ]

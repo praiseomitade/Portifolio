@@ -61,7 +61,7 @@ function render(d) {
   const resume = url(d.contact?.resume);
   const resumeButton = resume ? `<a class="btn btn-secondary" href="${resume}" download>${esc(h.secondaryButton)} <span aria-hidden="true">↓</span></a>` : `<span class="btn btn-secondary btn-disabled" title="Resume download will activate when the CV file is added" aria-disabled="true">${esc(h.secondaryButton)} <span aria-hidden="true">↓</span></span>`;
   el('hero-copy').innerHTML = `<div class="eyebrow">${esc(h.eyebrow)}</div><h1>${h.greeting ? `<span class="hero-greeting">${esc(h.greeting)}</span>` : ''}${esc(h.name)}</h1><div class="hero-title">${esc(h.title)}</div>${h.description ? `<p class="hero-description">${esc(h.description)}</p>` : ''}<div class="hero-actions"><a class="btn btn-primary" href="#projects">${esc(h.primaryButton)} <span aria-hidden="true">${linkArrow}</span></a>${resumeButton}</div><a class="hero-tertiary" href="#contact">${esc(h.tertiaryButton || "Let's Connect")} <span aria-hidden="true">→</span></a><div class="hero-caption">${esc(d.site.availability)}</div>`;
-  el('hero-visual').innerHTML = `<div class="portrait-outline"></div><div class="portrait-box"><img src="${url(h.image)}" alt="${esc(h.imageAlt)}" /></div><div class="photo-badge"><span class="symbol">✦</span><strong>${esc(h.tagline)}</strong><small>Data • Insight • Impact</small></div>`;
+  el('hero-visual').innerHTML = `<div class="portrait-outline"></div><div class="portrait-box"><img src="${url(h.image)}" alt="${esc(h.imageAlt)}" fetchpriority="high" decoding="async" /></div><div class="photo-badge"><span class="symbol">✦</span><strong>${esc(h.tagline)}</strong><small>Data • Insight • Impact</small></div>`;
   el('metrics').innerHTML = (d.metrics || []).map(m => `<div class="metric"><strong>${esc(m.value)}</strong><span>${esc(m.label)}</span></div>`).join('');
   el('expertise-heading').innerHTML = heading(d.expertise);
   el('expertise-cards').innerHTML = (d.expertise.cards || []).map(c => `<article class="card"><div class="card-icon" aria-hidden="true">${esc(c.icon)}</div><h3>${esc(c.title)}</h3><p>${esc(c.description)}</p><div class="tags">${tags(c.tags)}</div></article>`).join('');
@@ -111,7 +111,7 @@ function render(d) {
       return `<span class="tag">${Object.hasOwn(icons,key)?mark(key):''}${esc(t)}</span>`;
     }).join('');
     return `<article class="project">
-      <div class="project-visual">${url(p.image)?`<img loading="lazy" src="${url(p.image)}" alt="${esc(p.title)} preview">`:''}</div>
+      <div class="project-visual">${url(p.image)?`<img loading="lazy" decoding="async" src="${url(p.image)}" alt="${esc(p.title)} preview">`:''}</div>
       <div class="project-body"><div class="project-category">${esc(p.category)}</div>
         <h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><div class="tags">${labels}</div>
         <div class="project-actions">
@@ -143,7 +143,7 @@ function render(d) {
   el('cert-heading').innerHTML = heading(d.certifications);
   el('cert-list').innerHTML = (d.certifications.items || []).map(c => {
     const item = typeof c === 'string' ? {title:c,issuer:'',image:'',link:''} : c;
-    const preview = url(item.image) ? `<img src="${url(item.image)}" alt="Certificate preview: ${esc(item.title)}" loading="lazy" />` : `<div class="cert-preview-fallback" aria-hidden="true"><span>✦</span><span>Certificate</span></div>`;
+    const preview = url(item.image) ? `<img src="${url(item.image)}" alt="Certificate preview: ${esc(item.title)}" loading="lazy" decoding="async" />` : `<div class="cert-preview-fallback" aria-hidden="true"><span>✦</span><span>Certificate</span></div>`;
     const action = url(item.link) ? `<a class="cert-action" href="${url(item.link)}" target="_blank" rel="noopener noreferrer">View Certificate ${linkArrow}</a>` : `<span class="cert-action cert-action-disabled" aria-disabled="true" title="Certificate file has not been added">Certificate coming soon</span>`;
     return `<article class="cert-card"><div class="cert-preview">${preview}</div><div class="cert-card-body"><span class="cert-label">PROFESSIONAL CERTIFICATION</span><h3>${esc(item.title)}</h3><p>Issued by ${esc(item.issuer || 'Issuing organization not specified')}</p>${action}</div></article>`;
   }).join('');
@@ -186,5 +186,36 @@ function render(d) {
   el('footer-text').textContent = d.site.footer;
   document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => { el('site-nav').classList.remove('is-open'); document.querySelector('.menu-toggle').setAttribute('aria-expanded','false'); }));
 }
-fetch('content.json', {cache:'no-store'}).then(r => {if (!r.ok) throw new Error('Could not load content.json'); return r.json();}).then(render).catch(err => {el('hero-copy').textContent = `Unable to load website content: ${err.message}. Open this website through a local server or GitHub Pages, not directly as a file.`;});
+// Keep the pre-rendered portfolio available while the CMS content is requested.
+// Revalidate cached content instead of forcing a full download on every visit.
+async function loadContent() {
+  const status = el('content-status');
+  const retry = el('retry-content');
+  const message = el('content-message');
+  retry.disabled = true;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch('content.json', {cache:'no-cache', signal:controller.signal});
+    if (!response.ok) throw new Error('Content request failed: ' + response.status);
+    const content = await response.json();
+    if (!content.site || !content.hero || !content.tools || !Array.isArray(content.projects?.items) || !content.contact) {
+      throw new Error('Portfolio content is incomplete');
+    }
+    render(content);
+    status.hidden = true;
+  } catch (error) {
+    console.warn('Portfolio content refresh failed:', error);
+    message.textContent = 'The latest portfolio details could not be refreshed. The saved version is still available.';
+    status.hidden = false;
+  } finally {
+    clearTimeout(timeout);
+    retry.disabled = false;
+  }
+}
+el('retry-content').addEventListener('click', () => {
+  el('content-message').textContent = 'Refreshing portfolio…';
+  loadContent();
+});
+loadContent();
 document.querySelector('.menu-toggle').addEventListener('click', e => {const n = el('site-nav'); const open = n.classList.toggle('is-open');e.currentTarget.setAttribute('aria-expanded',String(open));});
